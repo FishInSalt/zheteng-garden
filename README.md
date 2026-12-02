@@ -3,6 +3,7 @@
 折腾客的个人技术博客。基于 Astro 7 和 AstroPaper 6.1，Markdown / MDX 写作，静态生成，Pagefind 搜索。
 
 - 在线博客：[折腾有记](https://zheteng-garden.pages.dev/)
+- [《Coding Agent 原理与实践》](https://zheteng-garden.pages.dev/ink/)结合 Ink 源码，介绍终端 AI 助手如何调用模型与工具、管理上下文。
 - 搭建记录：[从零搭建「折腾有记」：Astro 技术博客实践](https://zheteng-garden.pages.dev/posts/building-zheteng-garden/)
 - 源码仓库：[FishInSalt/zheteng-garden](https://github.com/FishInSalt/zheteng-garden)（公开）
 
